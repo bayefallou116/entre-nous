@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10101b"><title>ENTRE NOUS — Faisons connaissance</title>
+<style>
+:root{--bg:#0d0d16;--panel:#171725;--panel2:#202033;--line:#303047;--txt:#f7f5ff;--muted:#aaa8bd;--pink:#ff5c9a;--violet:#9b72ff;--green:#54d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#292044 0,transparent 32%),var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,Arial,sans-serif;min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer;border:0;color:white;font-weight:700;border-radius:14px;padding:13px 18px;background:linear-gradient(110deg,var(--violet),var(--pink));box-shadow:0 8px 25px #9b72ff30}button:disabled{opacity:.5;cursor:not-allowed}
+.wrap{max-width:1080px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;padding:10px 0 28px}.brand{font-size:25px;font-weight:950;letter-spacing:2px}.brand span{color:var(--pink)}.status{font-size:12px;color:var(--green);border:1px solid #54d6a044;padding:7px 11px;border-radius:30px}
+.hero{text-align:center;padding:40px 15px 30px}.eyebrow{color:#d5baff;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:11px}.hero h1{font-size:clamp(36px,7vw,65px);line-height:1.04;margin:14px auto;max-width:760px}.grad{background:linear-gradient(90deg,#c5a7ff,#ff80b1);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:560px;margin:15px auto 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:720px;margin:25px auto}.choice{background:linear-gradient(145deg,#211d35,#171725);border:1px solid var(--line);padding:20px;border-radius:20px;text-align:left;cursor:pointer;transition:.2s}.choice.active{border-color:var(--violet);box-shadow:0 0 0 2px #9b72ff22}.choice b{display:block;font-size:17px;margin:5px 0}.choice small{color:var(--muted)}.emoji{font-size:27px}
+.controls{max-width:720px;margin:0 auto;background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:22px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.field{flex:1;min-width:150px}.field label{display:block;color:var(--muted);font-size:12px;margin:0 0 7px}.field select,.field input{width:100%;background:#10101b;color:white;border:1px solid var(--line);padding:12px;border-radius:12px;outline:none}.start{width:100%;margin-top:17px;padding:16px;font-size:15px}.fine{text-align:center;color:var(--muted);font-size:11px;margin:14px 0 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:45px 0}.feature{background:#151522;border:1px solid var(--line);border-radius:18px;padding:18px}.feature strong{display:block;margin:8px 0 4px}.feature p{color:var(--muted);font-size:13px;margin:0}.foot{text-align:center;color:var(--muted);font-size:12px;padding:20px 0 35px}
+.overlay{position:fixed;inset:0;background:#090910ee;display:none;align-items:center;justify-content:center;padding:15px;z-index:5}.overlay.show{display:flex}.modal{width:min(620px,100%);background:var(--panel);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 25px 90px #0009}.modalhead{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line)}.modalhead button{padding:8px 12px;background:#303047;box-shadow:none}.chatbody{padding:18px}.match{text-align:center;padding:12px}.avatar{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;margin:auto;background:linear-gradient(135deg,#9b72ff,#ff5c9a);font-size:30px}.match h2{margin:10px 0 2px}.match p{color:var(--muted);margin:0}.messages{height:230px;overflow:auto;background:#10101b;border-radius:15px;padding:13px;margin:18px 0;display:flex;flex-direction:column;gap:9px}.bubble{max-width:82%;padding:10px 13px;border-radius:15px;background:#29263b;align-self:flex-start;overflow-wrap:anywhere}.bubble.mine{align-self:flex-end;background:#6546a5}.chatinput{display:flex;gap:8px}.chatinput input{min-width:0;flex:1;background:#10101b;border:1px solid var(--line);border-radius:12px;padding:12px;color:white}.chatinput button{padding:10px 16px}.notice{color:#ffcf8a;font-size:12px;margin:12px 0 0}.actions{display:flex;gap:8px;margin-top:13px}.actions button{flex:1;background:#343347;box-shadow:none}.actions .next{background:linear-gradient(110deg,var(--violet),var(--pink))}
+@media(max-width:650px){.features{grid-template-columns:1fr}.grid{gap:9px}.choice{padding:15px}.hero{padding-top:25px}.wrap{padding:15px}}
+</style></head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">ENTRE <span>NOUS.</span></div><div class="status">● Espace de discussion</div></header>
+<section class="hero"><div class="eyebrow">Anonyme • Simple • Sénégal & diaspora</div><h1>Parfois, une belle rencontre commence par <span class="grad">un simple salut.</span></h1><p>Fais connaissance avec quelqu’un de nouveau. Pas besoin de compte, juste l’envie de discuter dans le respect.</p></section>
+<section class="grid" aria-label="Choisir un espace">
+<div class="choice active" data-region="senegal"><div class="emoji">🇸🇳</div><b>Au Sénégal</b><small>Rencontre des personnes au Sénégal</small></div>
+<div class="choice" data-region="diaspora"><div class="emoji">🌍</div><b>La diaspora</b><small>Échange avec des Sénégalais ailleurs</small></div>
+</section>
+<section class="controls"><div class="row">
+<div class="field"><label for="lang">Langue de discussion</label><select id="lang"><option>Français</option><option>Wolof</option><option>Français / Wolof</option><option>English</option></select></div>
+<div class="field"><label for="pseudo">Ton pseudo (facultatif)</label><input id="pseudo" maxlength="20" placeholder="Ex. Nijaay_221"></div>
+</div><button class="start" id="start">Trouver quelqu’un ✨</button><p class="fine">Aucune inscription • Ne partage jamais tes informations personnelles</p></section>
+<section class="features">
+<div class="feature"><div class="emoji">🎭</div><strong>Reste anonyme</strong><p>Utilise un pseudo temporaire et choisis ce que tu souhaites partager.</p></div>
+<div class="feature"><div class="emoji">💬</div><strong>Discussion spontanée</strong><p>Fais connaissance, échange des idées et découvre d’autres horizons.</p></div>
+<div class="feature"><div class="emoji">🛡️</div><strong>Le respect avant tout</strong><p>Tu peux quitter une conversation et signaler un comportement inapproprié.</p></div>
+</section>
+<footer class="foot">ENTRE NOUS © 2026 — Les meilleures conversations commencent avec le respect. <br>Prototype de démonstration : les discussions en direct nécessitent le serveur décrit dans le guide.</footer>
+</div>
+<div class="overlay" id="overlay"><div class="modal">
+<div class="modalhead"><b id="modalTitle">ENTRE NOUS · Discussion</b><button id="close" aria-label="Fermer">✕</button></div>
+<div class="chatbody">
+<div class="match"><div class="avatar">👤</div><h2 id="matchName">Inconnu_221</h2><p id="matchInfo">Partenaire de discussion · Anonyme</p></div>
+<div class="messages" id="messages"><div class="bubble">Salam ! 👋🏾 Heureux de faire ta connaissance.</div><div class="bubble">Petit rappel : reste respectueux et protège tes informations personnelles.</div></div>
+<div class="chatinput"><input id="message" maxlength="500" placeholder="Écris ton message..." autocomplete="off"><button id="send">Envoyer</button></div>
+<p class="notice">Mode aperçu : les messages sont simulés sur cet appareil. Aucun autre utilisateur ne les reçoit.</p>
+<div class="actions"><button id="report">⚑ Signaler</button><button id="leave">Quitter</button><button class="next" id="next">Suivant ↗</button></div>
+</div></div></div>
+<script>
+let region='senegal';const $=id=>document.getElementById(id);
+document.querySelectorAll('.choice').forEach(el=>el.addEventListener('click',()=>{document.querySelectorAll('.choice').forEach(x=>x.classList.remove('active'));el.classList.add('active');region=el.dataset.region;}));
+function openChat(){const pseudo=$('pseudo').value.trim();$('matchName').textContent=['Sunu_221','TerangaFriend','Nio_Far','JammRek','Waxtaaner'][Math.floor(Math.random()*5)];$('matchInfo').textContent=(region==='senegal'?'Au Sénégal':'Dans la diaspora')+' · '+$('lang').value;$('messages').innerHTML='<div class="bubble">Salam ! 👋🏾 Heureux de faire ta connaissance.</div><div class="bubble">Petit rappel : reste respectueux et protège tes informations personnelles.</div>';$('overlay').classList.add('show');}
+$('start').onclick=openChat;$('close').onclick=()=>$('overlay').classList.remove('show');$('leave').onclick=()=>$('overlay').classList.remove('show');$('next').onclick=openChat;
+function send(){const val=$('message').value.trim();if(!val)return;const b=document.createElement('div');b.className='bubble mine';b.textContent=val;$('messages').appendChild(b);$('message').value='';$('messages').scrollTop=$('messages').scrollHeight;}
+$('send').onclick=send;$('message').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
+$('report').onclick=()=>alert('Merci. Dans la version en ligne, ce signalement sera transmis à la modération.');document.addEventListener('keydown',e=>{if(e.key==='Escape')$('overlay').classList.remove('show')});
+</script></body></html>
